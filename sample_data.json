@@ -1,0 +1,2 @@
+python redactor_qa.py --input sample_data.json --output qa_report.json --queue-csv review_queue.csv
+python -m unittest discover -s . -p "test_*.py"
